@@ -1,0 +1,7 @@
+{
+  "appId": "com.gatebtqp.app",
+  "appName": "GATE BT QP",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
